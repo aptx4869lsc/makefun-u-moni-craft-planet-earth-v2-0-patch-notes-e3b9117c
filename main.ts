@@ -37,3 +37,4 @@ const lines = [
 
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(`${outputDir}/planet-earth-v2-patch-notes.txt`, lines.join("\n") + "\n");
+// revised in build pass 2: tightened output
